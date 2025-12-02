@@ -1,0 +1,9 @@
+{
+  "repository": "Aeropaq/test-lib",
+  "version": "1.0.0",
+  "type": "library",
+  "description": "Testing utilities library for test-repo",
+  "language": "TypeScript",
+  "packageManager": "npm",
+  "dependencies": []
+}
